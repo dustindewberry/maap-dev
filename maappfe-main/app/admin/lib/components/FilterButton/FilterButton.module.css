@@ -1,0 +1,45 @@
+/* FilterButton Component Styles */
+
+.button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 16px;
+  border-radius: 4px;
+  border: 1px solid #D8DBDF;
+  background: #fff;
+  cursor: pointer;
+  font-size: 14px;
+  color: #25272C;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+}
+
+.button:hover {
+  border-color: var(--color-primary, #0D5EBF);
+}
+
+.button:active {
+  transform: scale(0.98);
+}
+
+.button.active {
+  border-color: var(--color-primary, #0D5EBF);
+  background: rgba(13, 94, 191, 0.05);
+}
+
+.button svg {
+  flex-shrink: 0;
+  width: 16px;
+  height: 16px;
+}
+
+.label {
+  font-weight: 500;
+}
+
+@media (min-width: 1024px) {
+  .button {
+    display: none;
+  }
+}

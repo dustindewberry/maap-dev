@@ -1,0 +1,31 @@
+/* Login page specific styles */
+/* Use this for styles that are too complex for Tailwind */
+
+.loginPage {
+  /* Example: Complex layout that's easier in CSS */
+}
+
+.formWrapper {
+  /* If you need custom form styling */
+}
+
+/* Custom animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.fadeIn {
+  animation: fadeIn 0.3s ease-in;
+}
+
+/* Media queries for complex responsive behavior */
+@media (max-width: 768px) {
+  .formWrapper {
+    /* Complex mobile-specific styles */
+  }
+}

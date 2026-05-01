@@ -1,0 +1,96 @@
+/* DropdownMenu Component Styles */
+
+.container {
+  position: relative;
+  display: inline-block;
+}
+
+.trigger {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #5B616E;
+  transition: color 0.2s ease;
+}
+
+.trigger:hover {
+  color: #25272C;
+}
+
+.trigger:focus {
+  outline: 2px solid var(--color-primary, #0D5EBF);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+.menu {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px 0 rgba(0, 0, 0, 0.1), 0 0 0 1px rgba(13, 94, 191, 0.2), 0 0 0 4px rgba(13, 94, 191, 0.05);
+  min-width: 180px;
+  z-index: 1000;
+  overflow: hidden;
+  animation: fadeIn 0.15s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.menuItem {
+  display: block;
+  width: 100%;
+  padding: 12px 16px;
+  text-align: left;
+  background: none;
+  border: none;
+  font-size: 14px;
+  font-weight: 450;
+  color: #25272C;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+  text-decoration: none;
+  font-family: inherit;
+}
+
+.menuItem:hover {
+  background-color: rgba(13, 94, 191, 0.05);
+}
+
+.menuItem:focus {
+  outline: none;
+  background-color: rgba(13, 94, 191, 0.05);
+}
+
+.menuItem:first-child {
+  border-top-left-radius: 8px;
+  border-top-right-radius: 8px;
+}
+
+.menuItem:last-child {
+  border-bottom-left-radius: 8px;
+  border-bottom-right-radius: 8px;
+}
+
+.dangerItem {
+  color: #dc2626;
+}
+
+.menuItem:hover .dangerItem,
+.menuItem:focus .dangerItem {
+  color: #dc2626;
+}

@@ -1,0 +1,142 @@
+/* Schedule-specific styles */
+
+/* Meeting Cell Styles */
+.meetingCellWrapper {
+  padding: 4px 10px 4px 4px;
+}
+
+.meetingCellInner {
+  padding: 12px;
+  border-left: 2px solid var(--color-primary);
+  border-radius: 8px;
+  background: #D6E6FF;
+  width: 100%;
+  gap: 12px;
+  display: flex;
+  align-items: center;
+  height: 100%;
+}
+
+.meetingCellName {
+  color: #00429D;
+  font-weight: 500;
+  font-size: 14px;
+}
+
+.meetingCellTime {
+  color: #00429D;
+  font-weight: 450;
+  font-size: 12px;
+}
+
+/* Schedule Cell Styles */
+.scheduleCell {
+  max-width: 200px;
+  width: 200px;
+  max-height: 100px;
+  height: 100px;
+}
+
+.scheduleCellBlocked {
+  background-color: var(--color-border-default);
+}
+
+.scheduleCellHoverOverlay {
+  width: calc(100% - 20px);
+  height: calc(100% - 20px);
+  border-radius: 4px;
+  border: 1px dashed var(--color-primary);
+  background: #FFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Schedule Cell Header */
+.scheduleCellHeader {
+  min-width: 120px;
+}
+
+/* Grid Container for Schedule Cells */
+.scheduleGrid {
+  grid-template-columns: minmax(200px, auto) repeat(var(--time-slots-count), 200px);
+}
+
+/* Grid Row for Participants */
+.scheduleGridRow {
+  grid-template-columns: minmax(200px, auto) repeat(var(--time-slots-count), 200px);
+}
+
+/* Avatar Styles */
+.avatarDefault {
+  width: 55px;
+  height: 55px;
+  border-radius: 4px;
+}
+
+/* Table Styles */
+.tableHeader {
+  background-color: var(--color-border-default);
+  padding: 12px 14px;
+}
+
+.tableCell {
+  padding: 12px 10px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 1024px) {
+  .scheduleGrid,
+  .scheduleGridRow {
+    grid-template-columns: minmax(200px, auto) repeat(var(--time-slots-count), 150px) !important;
+  }
+  
+  .scheduleCell {
+    width: 150px;
+    min-width: 150px;
+  }
+  
+  .scheduleCellHeader {
+    min-width: 100px;
+  }
+}
+
+@media (max-width: 640px) {
+  .scheduleGrid,
+  .scheduleGridRow {
+    grid-template-columns: minmax(200px, auto) repeat(var(--time-slots-count), 100px) !important;
+  }
+  
+  .scheduleCell {
+    width: 100px;
+    min-width: 100px;
+  }
+  
+  .scheduleCellHeader {
+    min-width: 80px;
+    font-size: 10px;
+    padding: 8px 4px;
+  }
+  
+  .avatarDefault {
+    width: 40px;
+    height: 40px;
+  }
+  
+  .meetingCellWrapper {
+    padding: 2px 6px 2px 2px;
+  }
+  
+  .meetingCellInner {
+    padding: 8px;
+    gap: 8px;
+  }
+  
+  .meetingCellName {
+    font-size: 12px;
+  }
+  
+  .meetingCellTime {
+    font-size: 10px;
+  }
+}

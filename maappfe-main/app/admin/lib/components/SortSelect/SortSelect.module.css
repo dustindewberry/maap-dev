@@ -1,0 +1,64 @@
+/* SortSelect Component Styles */
+
+.container {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  color: #5B616E;
+}
+
+.label {
+  white-space: nowrap;
+}
+
+.selectWrapper {
+  position: relative;
+  display: inline-block;
+}
+
+.select {
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  border-radius: 4px;
+  border: 1px solid #D8DBDF;
+  padding: 12px 32px 12px 16px;
+  font-size: 14px;
+  font-family: inherit;
+  background: #fff;
+  color: inherit;
+  cursor: pointer;
+  outline: none;
+  min-width: 120px;
+}
+
+.select::placeholder {
+  color: #4A4E5A;
+}
+
+.select:focus {
+  border-color: var(--color-primary, #0D5EBF);
+  box-shadow: 0 0 0 4px rgba(13, 94, 191, 0.1);
+}
+
+.arrow {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 16px;
+  height: 16px;
+  pointer-events: none;
+  transition: transform 0.2s ease;
+  color: #5B616E;
+}
+
+.selectWrapper:focus-within .arrow,
+.select:active ~ .arrow {
+  transform: translateY(-50%) rotate(180deg);
+}
+
+.arrowPath {
+  fill: currentColor;
+}

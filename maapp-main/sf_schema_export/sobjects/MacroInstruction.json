@@ -1,0 +1,3429 @@
+{
+  "actionOverrides": [],
+  "activateable": false,
+  "associateEntityType": null,
+  "associateParentEntity": null,
+  "childRelationships": [
+    {
+      "cascadeDelete": true,
+      "childSObject": "ExpressionFilter",
+      "deprecatedAndHidden": false,
+      "field": "ContextId",
+      "junctionIdListNames": [],
+      "junctionReferenceTo": [],
+      "relationshipName": null,
+      "restrictedDelete": false
+    },
+    {
+      "cascadeDelete": false,
+      "childSObject": "FlowExecutionErrorEvent",
+      "deprecatedAndHidden": false,
+      "field": "ContextRecordId",
+      "junctionIdListNames": [],
+      "junctionReferenceTo": [],
+      "relationshipName": null,
+      "restrictedDelete": false
+    },
+    {
+      "cascadeDelete": false,
+      "childSObject": "FlowOrchestrationWorkItem",
+      "deprecatedAndHidden": false,
+      "field": "RelatedRecordId",
+      "junctionIdListNames": [],
+      "junctionReferenceTo": [],
+      "relationshipName": "FlowOrchestrationWorkItems",
+      "restrictedDelete": false
+    },
+    {
+      "cascadeDelete": false,
+      "childSObject": "FlowRecordRelation",
+      "deprecatedAndHidden": false,
+      "field": "RelatedRecordId",
+      "junctionIdListNames": [],
+      "junctionReferenceTo": [],
+      "relationshipName": null,
+      "restrictedDelete": false
+    }
+  ],
+  "compactLayoutable": false,
+  "createable": true,
+  "custom": false,
+  "customSetting": false,
+  "deepCloneable": false,
+  "defaultImplementation": null,
+  "deletable": true,
+  "deprecatedAndHidden": false,
+  "extendedBy": null,
+  "extendsInterfaces": null,
+  "feedEnabled": false,
+  "fields": [
+    {
+      "aggregatable": true,
+      "aiPredictionField": false,
+      "autoNumber": false,
+      "byteLength": 18,
+      "calculated": false,
+      "calculatedFormula": null,
+      "cascadeDelete": false,
+      "caseSensitive": false,
+      "compoundFieldName": null,
+      "controllerName": null,
+      "createable": false,
+      "custom": false,
+      "defaultValue": null,
+      "defaultValueFormula": null,
+      "defaultedOnCreate": true,
+      "dependentPicklist": false,
+      "deprecatedAndHidden": false,
+      "digits": 0,
+      "displayLocationInDecimal": false,
+      "encrypted": false,
+      "externalId": false,
+      "extraTypeInfo": null,
+      "filterable": true,
+      "filteredLookupInfo": null,
+      "formulaTreatNullNumberAsZero": false,
+      "groupable": true,
+      "highScaleNumber": false,
+      "htmlFormatted": false,
+      "idLookup": true,
+      "inlineHelpText": null,
+      "label": "Macro Instruction ID",
+      "length": 18,
+      "mask": null,
+      "maskType": null,
+      "name": "Id",
+      "nameField": false,
+      "namePointing": false,
+      "nillable": false,
+      "permissionable": false,
+      "picklistValues": [],
+      "polymorphicForeignKey": false,
+      "precision": 0,
+      "queryByDistance": false,
+      "referenceTargetField": null,
+      "referenceTo": [],
+      "relationshipName": null,
+      "relationshipOrder": null,
+      "restrictedDelete": false,
+      "restrictedPicklist": false,
+      "scale": 0,
+      "searchPrefilterable": false,
+      "soapType": "tns:ID",
+      "sortable": true,
+      "type": "id",
+      "unique": false,
+      "updateable": false,
+      "writeRequiresMasterRead": false
+    },
+    {
+      "aggregatable": false,
+      "aiPredictionField": false,
+      "autoNumber": false,
+      "byteLength": 0,
+      "calculated": false,
+      "calculatedFormula": null,
+      "cascadeDelete": false,
+      "caseSensitive": false,
+      "compoundFieldName": null,
+      "controllerName": null,
+      "createable": false,
+      "custom": false,
+      "defaultValue": false,
+      "defaultValueFormula": null,
+      "defaultedOnCreate": true,
+      "dependentPicklist": false,
+      "deprecatedAndHidden": false,
+      "digits": 0,
+      "displayLocationInDecimal": false,
+      "encrypted": false,
+      "externalId": false,
+      "extraTypeInfo": null,
+      "filterable": true,
+      "filteredLookupInfo": null,
+      "formulaTreatNullNumberAsZero": false,
+      "groupable": true,
+      "highScaleNumber": false,
+      "htmlFormatted": false,
+      "idLookup": false,
+      "inlineHelpText": null,
+      "label": "Deleted",
+      "length": 0,
+      "mask": null,
+      "maskType": null,
+      "name": "IsDeleted",
+      "nameField": false,
+      "namePointing": false,
+      "nillable": false,
+      "permissionable": false,
+      "picklistValues": [],
+      "polymorphicForeignKey": false,
+      "precision": 0,
+      "queryByDistance": false,
+      "referenceTargetField": null,
+      "referenceTo": [],
+      "relationshipName": null,
+      "relationshipOrder": null,
+      "restrictedDelete": false,
+      "restrictedPicklist": false,
+      "scale": 0,
+      "searchPrefilterable": false,
+      "soapType": "xsd:boolean",
+      "sortable": true,
+      "type": "boolean",
+      "unique": false,
+      "updateable": false,
+      "writeRequiresMasterRead": false
+    },
+    {
+      "aggregatable": true,
+      "aiPredictionField": false,
+      "autoNumber": true,
+      "byteLength": 765,
+      "calculated": false,
+      "calculatedFormula": null,
+      "cascadeDelete": false,
+      "caseSensitive": false,
+      "compoundFieldName": null,
+      "controllerName": null,
+      "createable": false,
+      "custom": false,
+      "defaultValue": null,
+      "defaultValueFormula": null,
+      "defaultedOnCreate": true,
+      "dependentPicklist": false,
+      "deprecatedAndHidden": false,
+      "digits": 0,
+      "displayLocationInDecimal": false,
+      "encrypted": false,
+      "externalId": false,
+      "extraTypeInfo": null,
+      "filterable": true,
+      "filteredLookupInfo": null,
+      "formulaTreatNullNumberAsZero": false,
+      "groupable": false,
+      "highScaleNumber": false,
+      "htmlFormatted": false,
+      "idLookup": true,
+      "inlineHelpText": null,
+      "label": "Macro Instruction Name",
+      "length": 255,
+      "mask": null,
+      "maskType": null,
+      "name": "Name",
+      "nameField": true,
+      "namePointing": false,
+      "nillable": false,
+      "permissionable": false,
+      "picklistValues": [],
+      "polymorphicForeignKey": false,
+      "precision": 0,
+      "queryByDistance": false,
+      "referenceTargetField": null,
+      "referenceTo": [],
+      "relationshipName": null,
+      "relationshipOrder": null,
+      "restrictedDelete": false,
+      "restrictedPicklist": false,
+      "scale": 0,
+      "searchPrefilterable": false,
+      "soapType": "xsd:string",
+      "sortable": true,
+      "type": "string",
+      "unique": false,
+      "updateable": false,
+      "writeRequiresMasterRead": false
+    },
+    {
+      "aggregatable": true,
+      "aiPredictionField": false,
+      "autoNumber": false,
+      "byteLength": 9,
+      "calculated": false,
+      "calculatedFormula": null,
+      "cascadeDelete": false,
+      "caseSensitive": false,
+      "compoundFieldName": null,
+      "controllerName": null,
+      "createable": true,
+      "custom": false,
+      "defaultValue": "USD",
+      "defaultValueFormula": null,
+      "defaultedOnCreate": true,
+      "dependentPicklist": false,
+      "deprecatedAndHidden": false,
+      "digits": 0,
+      "displayLocationInDecimal": false,
+      "encrypted": false,
+      "externalId": false,
+      "extraTypeInfo": null,
+      "filterable": true,
+      "filteredLookupInfo": null,
+      "formulaTreatNullNumberAsZero": false,
+      "groupable": true,
+      "highScaleNumber": false,
+      "htmlFormatted": false,
+      "idLookup": false,
+      "inlineHelpText": null,
+      "label": "Currency ISO Code",
+      "length": 3,
+      "mask": null,
+      "maskType": null,
+      "name": "CurrencyIsoCode",
+      "nameField": false,
+      "namePointing": false,
+      "nillable": true,
+      "permissionable": false,
+      "picklistValues": [
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "British Pound",
+          "validFor": null,
+          "value": "GBP"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Euro",
+          "validFor": null,
+          "value": "EUR"
+        },
+        {
+          "active": true,
+          "defaultValue": true,
+          "label": "U.S. Dollar",
+          "validFor": null,
+          "value": "USD"
+        }
+      ],
+      "polymorphicForeignKey": false,
+      "precision": 0,
+      "queryByDistance": false,
+      "referenceTargetField": null,
+      "referenceTo": [],
+      "relationshipName": null,
+      "relationshipOrder": null,
+      "restrictedDelete": false,
+      "restrictedPicklist": true,
+      "scale": 0,
+      "searchPrefilterable": false,
+      "soapType": "xsd:string",
+      "sortable": true,
+      "type": "picklist",
+      "unique": false,
+      "updateable": true,
+      "writeRequiresMasterRead": false
+    },
+    {
+      "aggregatable": true,
+      "aiPredictionField": false,
+      "autoNumber": false,
+      "byteLength": 0,
+      "calculated": false,
+      "calculatedFormula": null,
+      "cascadeDelete": false,
+      "caseSensitive": false,
+      "compoundFieldName": null,
+      "controllerName": null,
+      "createable": false,
+      "custom": false,
+      "defaultValue": null,
+      "defaultValueFormula": null,
+      "defaultedOnCreate": true,
+      "dependentPicklist": false,
+      "deprecatedAndHidden": false,
+      "digits": 0,
+      "displayLocationInDecimal": false,
+      "encrypted": false,
+      "externalId": false,
+      "extraTypeInfo": null,
+      "filterable": true,
+      "filteredLookupInfo": null,
+      "formulaTreatNullNumberAsZero": false,
+      "groupable": false,
+      "highScaleNumber": false,
+      "htmlFormatted": false,
+      "idLookup": false,
+      "inlineHelpText": null,
+      "label": "Created Date",
+      "length": 0,
+      "mask": null,
+      "maskType": null,
+      "name": "CreatedDate",
+      "nameField": false,
+      "namePointing": false,
+      "nillable": false,
+      "permissionable": false,
+      "picklistValues": [],
+      "polymorphicForeignKey": false,
+      "precision": 0,
+      "queryByDistance": false,
+      "referenceTargetField": null,
+      "referenceTo": [],
+      "relationshipName": null,
+      "relationshipOrder": null,
+      "restrictedDelete": false,
+      "restrictedPicklist": false,
+      "scale": 0,
+      "searchPrefilterable": false,
+      "soapType": "xsd:dateTime",
+      "sortable": true,
+      "type": "datetime",
+      "unique": false,
+      "updateable": false,
+      "writeRequiresMasterRead": false
+    },
+    {
+      "aggregatable": true,
+      "aiPredictionField": false,
+      "autoNumber": false,
+      "byteLength": 18,
+      "calculated": false,
+      "calculatedFormula": null,
+      "cascadeDelete": false,
+      "caseSensitive": false,
+      "compoundFieldName": null,
+      "controllerName": null,
+      "createable": false,
+      "custom": false,
+      "defaultValue": null,
+      "defaultValueFormula": null,
+      "defaultedOnCreate": true,
+      "dependentPicklist": false,
+      "deprecatedAndHidden": false,
+      "digits": 0,
+      "displayLocationInDecimal": false,
+      "encrypted": false,
+      "externalId": false,
+      "extraTypeInfo": null,
+      "filterable": true,
+      "filteredLookupInfo": null,
+      "formulaTreatNullNumberAsZero": false,
+      "groupable": true,
+      "highScaleNumber": false,
+      "htmlFormatted": false,
+      "idLookup": false,
+      "inlineHelpText": null,
+      "label": "Created By ID",
+      "length": 18,
+      "mask": null,
+      "maskType": null,
+      "name": "CreatedById",
+      "nameField": false,
+      "namePointing": false,
+      "nillable": false,
+      "permissionable": false,
+      "picklistValues": [],
+      "polymorphicForeignKey": false,
+      "precision": 0,
+      "queryByDistance": false,
+      "referenceTargetField": null,
+      "referenceTo": [
+        "User"
+      ],
+      "relationshipName": "CreatedBy",
+      "relationshipOrder": null,
+      "restrictedDelete": false,
+      "restrictedPicklist": false,
+      "scale": 0,
+      "searchPrefilterable": false,
+      "soapType": "tns:ID",
+      "sortable": true,
+      "type": "reference",
+      "unique": false,
+      "updateable": false,
+      "writeRequiresMasterRead": false
+    },
+    {
+      "aggregatable": true,
+      "aiPredictionField": false,
+      "autoNumber": false,
+      "byteLength": 0,
+      "calculated": false,
+      "calculatedFormula": null,
+      "cascadeDelete": false,
+      "caseSensitive": false,
+      "compoundFieldName": null,
+      "controllerName": null,
+      "createable": false,
+      "custom": false,
+      "defaultValue": null,
+      "defaultValueFormula": null,
+      "defaultedOnCreate": true,
+      "dependentPicklist": false,
+      "deprecatedAndHidden": false,
+      "digits": 0,
+      "displayLocationInDecimal": false,
+      "encrypted": false,
+      "externalId": false,
+      "extraTypeInfo": null,
+      "filterable": true,
+      "filteredLookupInfo": null,
+      "formulaTreatNullNumberAsZero": false,
+      "groupable": false,
+      "highScaleNumber": false,
+      "htmlFormatted": false,
+      "idLookup": false,
+      "inlineHelpText": null,
+      "label": "Last Modified Date",
+      "length": 0,
+      "mask": null,
+      "maskType": null,
+      "name": "LastModifiedDate",
+      "nameField": false,
+      "namePointing": false,
+      "nillable": false,
+      "permissionable": false,
+      "picklistValues": [],
+      "polymorphicForeignKey": false,
+      "precision": 0,
+      "queryByDistance": false,
+      "referenceTargetField": null,
+      "referenceTo": [],
+      "relationshipName": null,
+      "relationshipOrder": null,
+      "restrictedDelete": false,
+      "restrictedPicklist": false,
+      "scale": 0,
+      "searchPrefilterable": false,
+      "soapType": "xsd:dateTime",
+      "sortable": true,
+      "type": "datetime",
+      "unique": false,
+      "updateable": false,
+      "writeRequiresMasterRead": false
+    },
+    {
+      "aggregatable": true,
+      "aiPredictionField": false,
+      "autoNumber": false,
+      "byteLength": 18,
+      "calculated": false,
+      "calculatedFormula": null,
+      "cascadeDelete": false,
+      "caseSensitive": false,
+      "compoundFieldName": null,
+      "controllerName": null,
+      "createable": false,
+      "custom": false,
+      "defaultValue": null,
+      "defaultValueFormula": null,
+      "defaultedOnCreate": true,
+      "dependentPicklist": false,
+      "deprecatedAndHidden": false,
+      "digits": 0,
+      "displayLocationInDecimal": false,
+      "encrypted": false,
+      "externalId": false,
+      "extraTypeInfo": null,
+      "filterable": true,
+      "filteredLookupInfo": null,
+      "formulaTreatNullNumberAsZero": false,
+      "groupable": true,
+      "highScaleNumber": false,
+      "htmlFormatted": false,
+      "idLookup": false,
+      "inlineHelpText": null,
+      "label": "Last Modified By ID",
+      "length": 18,
+      "mask": null,
+      "maskType": null,
+      "name": "LastModifiedById",
+      "nameField": false,
+      "namePointing": false,
+      "nillable": false,
+      "permissionable": false,
+      "picklistValues": [],
+      "polymorphicForeignKey": false,
+      "precision": 0,
+      "queryByDistance": false,
+      "referenceTargetField": null,
+      "referenceTo": [
+        "User"
+      ],
+      "relationshipName": "LastModifiedBy",
+      "relationshipOrder": null,
+      "restrictedDelete": false,
+      "restrictedPicklist": false,
+      "scale": 0,
+      "searchPrefilterable": false,
+      "soapType": "tns:ID",
+      "sortable": true,
+      "type": "reference",
+      "unique": false,
+      "updateable": false,
+      "writeRequiresMasterRead": false
+    },
+    {
+      "aggregatable": true,
+      "aiPredictionField": false,
+      "autoNumber": false,
+      "byteLength": 0,
+      "calculated": false,
+      "calculatedFormula": null,
+      "cascadeDelete": false,
+      "caseSensitive": false,
+      "compoundFieldName": null,
+      "controllerName": null,
+      "createable": false,
+      "custom": false,
+      "defaultValue": null,
+      "defaultValueFormula": null,
+      "defaultedOnCreate": true,
+      "dependentPicklist": false,
+      "deprecatedAndHidden": false,
+      "digits": 0,
+      "displayLocationInDecimal": false,
+      "encrypted": false,
+      "externalId": false,
+      "extraTypeInfo": null,
+      "filterable": true,
+      "filteredLookupInfo": null,
+      "formulaTreatNullNumberAsZero": false,
+      "groupable": false,
+      "highScaleNumber": false,
+      "htmlFormatted": false,
+      "idLookup": false,
+      "inlineHelpText": null,
+      "label": "System Modstamp",
+      "length": 0,
+      "mask": null,
+      "maskType": null,
+      "name": "SystemModstamp",
+      "nameField": false,
+      "namePointing": false,
+      "nillable": false,
+      "permissionable": false,
+      "picklistValues": [],
+      "polymorphicForeignKey": false,
+      "precision": 0,
+      "queryByDistance": false,
+      "referenceTargetField": null,
+      "referenceTo": [],
+      "relationshipName": null,
+      "relationshipOrder": null,
+      "restrictedDelete": false,
+      "restrictedPicklist": false,
+      "scale": 0,
+      "searchPrefilterable": false,
+      "soapType": "xsd:dateTime",
+      "sortable": true,
+      "type": "datetime",
+      "unique": false,
+      "updateable": false,
+      "writeRequiresMasterRead": false
+    },
+    {
+      "aggregatable": true,
+      "aiPredictionField": false,
+      "autoNumber": false,
+      "byteLength": 18,
+      "calculated": false,
+      "calculatedFormula": null,
+      "cascadeDelete": false,
+      "caseSensitive": false,
+      "compoundFieldName": null,
+      "controllerName": null,
+      "createable": true,
+      "custom": false,
+      "defaultValue": null,
+      "defaultValueFormula": null,
+      "defaultedOnCreate": false,
+      "dependentPicklist": false,
+      "deprecatedAndHidden": false,
+      "digits": 0,
+      "displayLocationInDecimal": false,
+      "encrypted": false,
+      "externalId": false,
+      "extraTypeInfo": null,
+      "filterable": true,
+      "filteredLookupInfo": null,
+      "formulaTreatNullNumberAsZero": false,
+      "groupable": true,
+      "highScaleNumber": false,
+      "htmlFormatted": false,
+      "idLookup": false,
+      "inlineHelpText": null,
+      "label": "Macro ID",
+      "length": 18,
+      "mask": null,
+      "maskType": null,
+      "name": "MacroId",
+      "nameField": false,
+      "namePointing": false,
+      "nillable": false,
+      "permissionable": false,
+      "picklistValues": [],
+      "polymorphicForeignKey": false,
+      "precision": 0,
+      "queryByDistance": false,
+      "referenceTargetField": null,
+      "referenceTo": [
+        "Macro"
+      ],
+      "relationshipName": "Macro",
+      "relationshipOrder": null,
+      "restrictedDelete": false,
+      "restrictedPicklist": false,
+      "scale": 0,
+      "searchPrefilterable": false,
+      "soapType": "tns:ID",
+      "sortable": true,
+      "type": "reference",
+      "unique": false,
+      "updateable": false,
+      "writeRequiresMasterRead": false
+    },
+    {
+      "aggregatable": true,
+      "aiPredictionField": false,
+      "autoNumber": false,
+      "byteLength": 765,
+      "calculated": false,
+      "calculatedFormula": null,
+      "cascadeDelete": false,
+      "caseSensitive": false,
+      "compoundFieldName": null,
+      "controllerName": null,
+      "createable": true,
+      "custom": false,
+      "defaultValue": null,
+      "defaultValueFormula": null,
+      "defaultedOnCreate": false,
+      "dependentPicklist": false,
+      "deprecatedAndHidden": false,
+      "digits": 0,
+      "displayLocationInDecimal": false,
+      "encrypted": false,
+      "externalId": false,
+      "extraTypeInfo": null,
+      "filterable": true,
+      "filteredLookupInfo": null,
+      "formulaTreatNullNumberAsZero": false,
+      "groupable": true,
+      "highScaleNumber": false,
+      "htmlFormatted": false,
+      "idLookup": false,
+      "inlineHelpText": null,
+      "label": "Operation",
+      "length": 255,
+      "mask": null,
+      "maskType": null,
+      "name": "Operation",
+      "nameField": false,
+      "namePointing": false,
+      "nillable": false,
+      "permissionable": false,
+      "picklistValues": [
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "select",
+          "validFor": null,
+          "value": "Select"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "set",
+          "validFor": null,
+          "value": "Set"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "insert",
+          "validFor": null,
+          "value": "Insert"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "submit",
+          "validFor": null,
+          "value": "Submit"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "close",
+          "validFor": null,
+          "value": "Close"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "if",
+          "validFor": null,
+          "value": "If"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "elseif",
+          "validFor": null,
+          "value": "ElseIf"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "else",
+          "validFor": null,
+          "value": "Else"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "endif",
+          "validFor": null,
+          "value": "EndIf"
+        }
+      ],
+      "polymorphicForeignKey": false,
+      "precision": 0,
+      "queryByDistance": false,
+      "referenceTargetField": null,
+      "referenceTo": [],
+      "relationshipName": null,
+      "relationshipOrder": null,
+      "restrictedDelete": false,
+      "restrictedPicklist": true,
+      "scale": 0,
+      "searchPrefilterable": false,
+      "soapType": "xsd:string",
+      "sortable": true,
+      "type": "picklist",
+      "unique": false,
+      "updateable": true,
+      "writeRequiresMasterRead": false
+    },
+    {
+      "aggregatable": true,
+      "aiPredictionField": false,
+      "autoNumber": false,
+      "byteLength": 765,
+      "calculated": false,
+      "calculatedFormula": null,
+      "cascadeDelete": false,
+      "caseSensitive": false,
+      "compoundFieldName": null,
+      "controllerName": null,
+      "createable": true,
+      "custom": false,
+      "defaultValue": null,
+      "defaultValueFormula": null,
+      "defaultedOnCreate": false,
+      "dependentPicklist": false,
+      "deprecatedAndHidden": false,
+      "digits": 0,
+      "displayLocationInDecimal": false,
+      "encrypted": false,
+      "externalId": false,
+      "extraTypeInfo": null,
+      "filterable": true,
+      "filteredLookupInfo": null,
+      "formulaTreatNullNumberAsZero": false,
+      "groupable": true,
+      "highScaleNumber": false,
+      "htmlFormatted": false,
+      "idLookup": false,
+      "inlineHelpText": null,
+      "label": "Target",
+      "length": 255,
+      "mask": null,
+      "maskType": null,
+      "name": "Target",
+      "nameField": false,
+      "namePointing": false,
+      "nillable": true,
+      "permissionable": false,
+      "picklistValues": [
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Access Type",
+          "validFor": null,
+          "value": "Field.CollaborationGroup.CollaborationType"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Account",
+          "validFor": null,
+          "value": "Field.Lead.Account__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Account Name",
+          "validFor": null,
+          "value": "Field.Contact.AccountId"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Account Name",
+          "validFor": null,
+          "value": "Field.Opportunity.AccountId"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active AB Test Tab",
+          "validFor": null,
+          "value": "Tab.et4ae5__abTest__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active AccountContact Tab",
+          "validFor": null,
+          "value": "Tab.CloudingoAgent__AccountContact__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Account Tab",
+          "validFor": null,
+          "value": "Tab.Account"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Action Plan Tab",
+          "validFor": null,
+          "value": "Tab.ActionPlan"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Add File Attachment Tab",
+          "validFor": null,
+          "value": "Tab.echosign_dev1__Attachment_Template__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Add Form Field Template Tab",
+          "validFor": null,
+          "value": "Tab.echosign_dev1__Layer_Template__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Add Recipient Tab",
+          "validFor": null,
+          "value": "Tab.echosign_dev1__Recipient_Template__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active AdminUISetting Tab",
+          "validFor": null,
+          "value": "Tab.rcsfl__AdminUISetting__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active AffectLayer Admin Setting Tab",
+          "validFor": null,
+          "value": "Tab.affectlayer__AffectLayer_Admin_Setting__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active AffectLayer Tab",
+          "validFor": null,
+          "value": "Tab.affectlayer__AffectLayer__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active AffectLayer User Setting Tab",
+          "validFor": null,
+          "value": "Tab.affectlayer__AffectLayer_User_Setting__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Affiliated Partners Tab",
+          "validFor": null,
+          "value": "Tab.Affiliated_Partners__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Aggregate Link Level Detail Tab",
+          "validFor": null,
+          "value": "Tab.et4ae5__AggregateLink__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Agreement Access Tab",
+          "validFor": null,
+          "value": "Tab.echosign_dev1__Agreement_Access__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Agreement Event Tab",
+          "validFor": null,
+          "value": "Tab.echosign_dev1__SIGN_AgreementEvent__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Agreement Notification Tab",
+          "validFor": null,
+          "value": "Tab.echosign_dev1__Agreement_Notification__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Agreement Tab",
+          "validFor": null,
+          "value": "Tab.echosign_dev1__SIGN_Agreement__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Agreement Template Tab",
+          "validFor": null,
+          "value": "Tab.echosign_dev1__Agreement_Template__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Agreement Type Tab",
+          "validFor": null,
+          "value": "Tab.echosign_dev1__Agreement_Type__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Asset Relationship Tab",
+          "validFor": null,
+          "value": "Tab.AssetRelationship"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Asset Tab",
+          "validFor": null,
+          "value": "Tab.Asset"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Attachment Mutex Tab",
+          "validFor": null,
+          "value": "Tab.echosign_dev1__Attachment_Mutex__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Attendee Old Tab",
+          "validFor": null,
+          "value": "Tab.Attendee1__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Attendee Tab",
+          "validFor": null,
+          "value": "Tab.Attendee_Status__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Authorization Form Consent Tab",
+          "validFor": null,
+          "value": "Tab.AuthorizationFormConsent"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Authorization Form Data Use Tab",
+          "validFor": null,
+          "value": "Tab.AuthorizationFormDataUse"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Authorization Form Tab",
+          "validFor": null,
+          "value": "Tab.AuthorizationForm"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Authorization Form Text Tab",
+          "validFor": null,
+          "value": "Tab.AuthorizationFormText"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Business Unit Tab",
+          "validFor": null,
+          "value": "Tab.et4ae5__Business_Unit__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Call Scheduled Tab",
+          "validFor": null,
+          "value": "Tab.Call_Scheduled__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Calls Scheduled by Sponsor Tab",
+          "validFor": null,
+          "value": "Tab.Calls_Scheduled_by_Sponsor__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Campaign Member Configuration Tab",
+          "validFor": null,
+          "value": "Tab.et4ae5__Campaign_Member_Configuration__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Case Tab",
+          "validFor": null,
+          "value": "Tab.Case"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Chorus Engagement Contact Tab",
+          "validFor": null,
+          "value": "Tab.affectlayer__ChorusEngagementContact__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Chorus Engagement User Tab",
+          "validFor": null,
+          "value": "Tab.affectlayer__ChorusEngagementUser__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active CldExtCfg Tab",
+          "validFor": null,
+          "value": "Tab.CloudingoAgent__CldExtCfg__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active CldIn Tab",
+          "validFor": null,
+          "value": "Tab.CloudingoAgent__CldIn__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Communication Subscription Channel Type Tab",
+          "validFor": null,
+          "value": "Tab.CommSubscriptionChannelType"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Communication Subscription Consent Tab",
+          "validFor": null,
+          "value": "Tab.CommSubscriptionConsent"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Communication Subscription Tab",
+          "validFor": null,
+          "value": "Tab.CommSubscription"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Communication Subscription Timing Tab",
+          "validFor": null,
+          "value": "Tab.CommSubscriptionTiming"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Configuration Tab",
+          "validFor": null,
+          "value": "Tab.et4ae5__Configuration__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Contact Point Address Tab",
+          "validFor": null,
+          "value": "Tab.ContactPointAddress"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Contact Point Email Tab",
+          "validFor": null,
+          "value": "Tab.ContactPointEmail"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Contact Point Phone Tab",
+          "validFor": null,
+          "value": "Tab.ContactPointPhone"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Contact Tab",
+          "validFor": null,
+          "value": "Tab.Contact"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Contract Tab",
+          "validFor": null,
+          "value": "Tab.Contract"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Credit Tab",
+          "validFor": null,
+          "value": "Tab.Credit__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Data Mapping Tab",
+          "validFor": null,
+          "value": "Tab.echosign_dev1__SIGN_Data_Mapping__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Data Use Purpose Tab",
+          "validFor": null,
+          "value": "Tab.DataUsePurpose"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Deals Done With Millennium Delegates Tab",
+          "validFor": null,
+          "value": "Tab.Deals_Done_With_Millennium_Delegates__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Describe Tab",
+          "validFor": null,
+          "value": "Tab.rh2__PS_Describe__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Describe Tab",
+          "validFor": null,
+          "value": "Tab.rh2__PS_Rollup_Dummy__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Describe Tab",
+          "validFor": null,
+          "value": "Tab.rh2__PS_Rollup_Conditions__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Dinner Attendee Tab",
+          "validFor": null,
+          "value": "Tab.Dinner_Attendee__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Dinner Sponsorships Tab",
+          "validFor": null,
+          "value": "Tab.Community_Dinner__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Document Key Mutex Tab",
+          "validFor": null,
+          "value": "Tab.echosign_dev1__DocumentKeyMutex__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Email Linkage Tab",
+          "validFor": null,
+          "value": "Tab.et4ae5__Email_Linkage__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Email Send Tab",
+          "validFor": null,
+          "value": "Tab.et4ae5__SendDefinition__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Engagement Channel Type Tab",
+          "validFor": null,
+          "value": "Tab.EngagementChannelType"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Engagement Tab",
+          "validFor": null,
+          "value": "Tab.Engagement__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Engagement Tab",
+          "validFor": null,
+          "value": "Tab.affectlayer__Engagement__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Error Log Tab",
+          "validFor": null,
+          "value": "Tab.LID__Error_Log__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Event Registration Tab",
+          "validFor": null,
+          "value": "Tab.Event_Registration__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Event Tab",
+          "validFor": null,
+          "value": "Tab.Event"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Event Tab",
+          "validFor": null,
+          "value": "Tab.Event__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active External Managed Account Tab",
+          "validFor": null,
+          "value": "Tab.DelegatedAccount"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active External Template Field Mapping Tab",
+          "validFor": null,
+          "value": "Tab.webm__External_Template_Field_Mapping__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Feed Item Tab",
+          "validFor": null,
+          "value": "Tab.FeedItem"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Field Mapping Tab",
+          "validFor": null,
+          "value": "Tab.webm__Field_Mapping__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Field Mapping Tab",
+          "validFor": null,
+          "value": "Tab.echosign_dev1__SIGN_Field_Mapping__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active File Mapping Tab",
+          "validFor": null,
+          "value": "Tab.echosign_dev1__SIGN_File_Mapping__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Files Connect Tab",
+          "validFor": null,
+          "value": "Tab.Files_Connect__x"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Filter Tab",
+          "validFor": null,
+          "value": "Tab.rh2__Filter__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Filter Tab",
+          "validFor": null,
+          "value": "Tab.rh2__HS_Filter__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Flow Personal Configuration Tab",
+          "validFor": null,
+          "value": "Tab.FlowPersonalConfiguration__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active FlowTableViewDefinition Tab",
+          "validFor": null,
+          "value": "Tab.FlowTableViewDefinition__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Form Field Child Mapping Entry Tab",
+          "validFor": null,
+          "value": "Tab.echosign_dev1__Form_Field_Child_Mapping_Entry__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Form Field Child Mapping Tab",
+          "validFor": null,
+          "value": "Tab.echosign_dev1__Form_Field_Child_Mapping__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Form Field Import Tab",
+          "validFor": null,
+          "value": "Tab.echosign_dev1__SIGN_Form_Field_Import__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Form Field Mapping Entry Tab",
+          "validFor": null,
+          "value": "Tab.echosign_dev1__SIGN_Form_Field_Mapping_Entry__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Form Field Mapping Tab",
+          "validFor": null,
+          "value": "Tab.echosign_dev1__SIGN_Form_Field_Mapping__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Formstack Document Tab",
+          "validFor": null,
+          "value": "Tab.webm__Webmerge_Document__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Formstack External Template Migration Tab",
+          "validFor": null,
+          "value": "Tab.webm__External_Template_Migration__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Formstack Mapping Criteria Tab",
+          "validFor": null,
+          "value": "Tab.webm__Webmerge_Mapping_Criteria__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Formstack Mapping Filter Tab",
+          "validFor": null,
+          "value": "Tab.webm__WebMerge_Mapping_Filter__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Formstack Mapping Tab",
+          "validFor": null,
+          "value": "Tab.webm__Webmerge_Mapping__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Group Mapping Tab",
+          "validFor": null,
+          "value": "Tab.echosign_dev1__EchoSignGroupMapping__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Group Tab",
+          "validFor": null,
+          "value": "Tab.CollaborationGroup"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Image Tab",
+          "validFor": null,
+          "value": "Tab.Image"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Individual Email Result Tab",
+          "validFor": null,
+          "value": "Tab.et4ae5__IndividualEmailResult__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Individual Link Level Detail Tab",
+          "validFor": null,
+          "value": "Tab.et4ae5__IndividualLink__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Individual Tab",
+          "validFor": null,
+          "value": "Tab.Individual"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Journey Tab",
+          "validFor": null,
+          "value": "Tab.et4ae5__Journey__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Lead Tab",
+          "validFor": null,
+          "value": "Tab.Lead"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Library Template Tab",
+          "validFor": null,
+          "value": "Tab.echosign_dev1__Library_Template__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Location Tab",
+          "validFor": null,
+          "value": "Tab.Location"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Location Trust Measure Tab",
+          "validFor": null,
+          "value": "Tab.LocationTrustMeasure"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Log Event Tab",
+          "validFor": null,
+          "value": "Tab.webm__LogEvent__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Log Tab",
+          "validFor": null,
+          "value": "Tab.CloudingoAgent__Log__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Log Tab",
+          "validFor": null,
+          "value": "Tab.LID__Log__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Map Data into Agreement Field Tab",
+          "validFor": null,
+          "value": "Tab.echosign_dev1__Field_Template__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active MC CDC Journey Tab",
+          "validFor": null,
+          "value": "Tab.et4ae5__MC_CDC_Journey__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Meeting Survey Tab",
+          "validFor": null,
+          "value": "Tab.Meeting_Survey__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Meeting Tab",
+          "validFor": null,
+          "value": "Tab.Meeting__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Merge Mapping Tab",
+          "validFor": null,
+          "value": "Tab.echosign_dev1__SIGN_Merge_Mapping__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Mobile Send Tab",
+          "validFor": null,
+          "value": "Tab.et4ae5__SMSDefinition__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Moment Tab",
+          "validFor": null,
+          "value": "Tab.affectlayer__Moment__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active My Activity Tab",
+          "validFor": null,
+          "value": "Tab.My_Activity__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Object Mapping Tab",
+          "validFor": null,
+          "value": "Tab.echosign_dev1__SIGN_Object_Mapping__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Online Attendee List Tab",
+          "validFor": null,
+          "value": "Tab.Attendee_List__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Online Attendee Tab",
+          "validFor": null,
+          "value": "Tab.Online_Attendee__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Operating Hours Tab",
+          "validFor": null,
+          "value": "Tab.OperatingHours"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Opportunity Contact Role Tab",
+          "validFor": null,
+          "value": "Tab.OpportunityContactRole"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Opportunity Tab",
+          "validFor": null,
+          "value": "Tab.Opportunity"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Package Customization Tab",
+          "validFor": null,
+          "value": "Tab.echosign_dev1__PKG_Customization__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active ParticipantSet Tab",
+          "validFor": null,
+          "value": "Tab.echosign_dev1__ParticipantSet__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Partners Tab",
+          "validFor": null,
+          "value": "Tab.Partners__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Party Consent Tab",
+          "validFor": null,
+          "value": "Tab.PartyConsent"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Post-Event Feedback Tab",
+          "validFor": null,
+          "value": "Tab.Post_Event_Feedback__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active POSync Tab",
+          "validFor": null,
+          "value": "Tab.CloudingoAgent__POSync__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active PO Tab",
+          "validFor": null,
+          "value": "Tab.CloudingoAgent__PO__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Process Exception Tab",
+          "validFor": null,
+          "value": "Tab.ProcessException"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Product Tab",
+          "validFor": null,
+          "value": "Tab.Product2"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Recipient Tab",
+          "validFor": null,
+          "value": "Tab.echosign_dev1__SIGN_Recipients__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Registration Form Tab",
+          "validFor": null,
+          "value": "Tab.Registration_Form__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Related Registration Tab",
+          "validFor": null,
+          "value": "Tab.Related_Registration__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active RingCentral Webinar Token Tab",
+          "validFor": null,
+          "value": "Tab.rcsfl__RingCentral_Webinar_Token__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active ROI Tab",
+          "validFor": null,
+          "value": "Tab.ROI__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Rollup Audit Tab",
+          "validFor": null,
+          "value": "Tab.rh2__PS_Rollup_Audit__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Rollup Export Tab",
+          "validFor": null,
+          "value": "Tab.rh2__PS_Export_Rollups__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Rollup Group Tab",
+          "validFor": null,
+          "value": "Tab.rh2__PS_Rollup_Group__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Rollup Helper Exception Tab",
+          "validFor": null,
+          "value": "Tab.rh2__PS_Exception__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Rollup Job Tab",
+          "validFor": null,
+          "value": "Tab.rh2__RH_Job__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Rollup Queue Tab",
+          "validFor": null,
+          "value": "Tab.rh2__PS_Queue__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Room Tab",
+          "validFor": null,
+          "value": "Tab.Room__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active SearchFilter Tab",
+          "validFor": null,
+          "value": "Tab.CloudingoAgent__SearchFilter__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Send Junction Tab",
+          "validFor": null,
+          "value": "Tab.et4ae5__SendJunction__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Session Tab",
+          "validFor": null,
+          "value": "Tab.Session__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Setup Data Tab",
+          "validFor": null,
+          "value": "Tab.LID__Setup_Data__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Signed Agreement Tab",
+          "validFor": null,
+          "value": "Tab.echosign_dev1__SIGN_SignedAgreement__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Sign Group Tab",
+          "validFor": null,
+          "value": "Tab.echosign_dev1__Sign_Group__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Sign Workflow Tab",
+          "validFor": null,
+          "value": "Tab.echosign_dev1__Sign_Workflow__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active SMS Junction Tab",
+          "validFor": null,
+          "value": "Tab.et4ae5__SMSJunction__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Social Post Tab",
+          "validFor": null,
+          "value": "Tab.SocialPost"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Speaker Tab",
+          "validFor": null,
+          "value": "Tab.Online_Speaker__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Speaker Tab",
+          "validFor": null,
+          "value": "Tab.Speaker__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Sponsorship Tab",
+          "validFor": null,
+          "value": "Tab.Sponsorship__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Support Request Tab",
+          "validFor": null,
+          "value": "Tab.Support_Ticket__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Support Request Tab",
+          "validFor": null,
+          "value": "Tab.et4ae5__SupportRequest__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Survey Reminder Tab",
+          "validFor": null,
+          "value": "Tab.Survey_Reminder__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Task Tab",
+          "validFor": null,
+          "value": "Tab.Task"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Track Tab",
+          "validFor": null,
+          "value": "Tab.Track__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Triggered Send Execution Tab",
+          "validFor": null,
+          "value": "Tab.et4ae5__Triggered_Send_Execution__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Triggered Send Tab",
+          "validFor": null,
+          "value": "Tab.et4ae5__Automated_Send__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Trigger Tab",
+          "validFor": null,
+          "value": "Tab.echosign_dev1__SIGN_Trigger__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active User Enabled Business Unit Tab",
+          "validFor": null,
+          "value": "Tab.et4ae5__UEBU__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active UserGems Tab",
+          "validFor": null,
+          "value": "Tab.UserGem__UserGems__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active User OAuth Tab",
+          "validFor": null,
+          "value": "Tab.LID__User_OAuth__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active User Sync Result Tab",
+          "validFor": null,
+          "value": "Tab.echosign_dev1__EchoSign_User_Sync_Result__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active User Tab",
+          "validFor": null,
+          "value": "Tab.User"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Venue Tab",
+          "validFor": null,
+          "value": "Tab.Venue__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Video Call Tab",
+          "validFor": null,
+          "value": "Tab.VideoCall"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Active Voice Call Tab",
+          "validFor": null,
+          "value": "Tab.VoiceCall"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Activity Type",
+          "validFor": null,
+          "value": "Field.Task.Activity_Type__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Add Record Action",
+          "validFor": null,
+          "value": "QuickAction.CollaborationGroup.NewGroupRecord"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "All-Day Event",
+          "validFor": null,
+          "value": "Field.Event.IsAllDayEvent"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Allow customers",
+          "validFor": null,
+          "value": "Field.CollaborationGroup.CanHaveGuests"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Amount",
+          "validFor": null,
+          "value": "Field.Opportunity.Amount"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Assigned To",
+          "validFor": null,
+          "value": "Field.Event.OwnerId"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Attachments",
+          "validFor": null,
+          "value": "Field.OutgoingEmail.AttachmentIds.end"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Attachments",
+          "validFor": null,
+          "value": "Field.OutgoingEmail.ContentDocumentIds.end"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "BCC",
+          "validFor": null,
+          "value": "Field.OutgoingEmail.BccAddress"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "BCC",
+          "validFor": null,
+          "value": "Field.OutgoingEmail.BccAddress.begin"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "BCC",
+          "validFor": null,
+          "value": "Field.OutgoingEmail.BccAddress.end"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Case Owner",
+          "validFor": null,
+          "value": "Field.Case.OwnerId"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Case Reason",
+          "validFor": null,
+          "value": "Field.Case.Reason"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "CC",
+          "validFor": null,
+          "value": "Field.OutgoingEmail.CcAddress.end"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "CC",
+          "validFor": null,
+          "value": "Field.OutgoingEmail.CcAddress.begin"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "CC",
+          "validFor": null,
+          "value": "Field.OutgoingEmail.CcAddress"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Change Date Action",
+          "validFor": null,
+          "value": "QuickAction.Task.Defer"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Change Date Action",
+          "validFor": null,
+          "value": "QuickAction.Task.rcsfl__Defer"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Change Date Action",
+          "validFor": null,
+          "value": "QuickAction.Task.rcsfl__Defer_0"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Change Due Date Action",
+          "validFor": null,
+          "value": "QuickAction.Task.ChangeDueDate"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Change Priority Action",
+          "validFor": null,
+          "value": "QuickAction.Task.rcsfl__UpdatePriority_0"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Change Priority Action",
+          "validFor": null,
+          "value": "QuickAction.Task.rcsfl__UpdatePriority"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Change Priority Action",
+          "validFor": null,
+          "value": "QuickAction.Task.UpdatePriority"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Change Priority Action",
+          "validFor": null,
+          "value": "QuickAction.Task.ChangePriority"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Change Status Action",
+          "validFor": null,
+          "value": "QuickAction.Task.UpdateStatus"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Change Status Action",
+          "validFor": null,
+          "value": "QuickAction.Task.rcsfl__UpdateStatus_0"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Change Status Action",
+          "validFor": null,
+          "value": "QuickAction.Task.ChangeStatus"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Change Status Action",
+          "validFor": null,
+          "value": "QuickAction.Task.rcsfl__UpdateStatus"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Close Case Action",
+          "validFor": null,
+          "value": "QuickAction.Case.CloseCaseLightning"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Close Date",
+          "validFor": null,
+          "value": "Field.Opportunity.CloseDate"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Comment",
+          "validFor": null,
+          "value": "Field.et4ae5__SupportRequest__c.et4ae5__Comment__c.cursor"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Comment",
+          "validFor": null,
+          "value": "Field.et4ae5__SupportRequest__c.et4ae5__Comment__c.end"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Comment",
+          "validFor": null,
+          "value": "Field.et4ae5__SupportRequest__c.et4ae5__Comment__c.begin"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Comment",
+          "validFor": null,
+          "value": "Field.et4ae5__SupportRequest__c.et4ae5__Comment__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Comments",
+          "validFor": null,
+          "value": "Field.Task.Description.cursor"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Comments",
+          "validFor": null,
+          "value": "Field.Task.Description"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Comments",
+          "validFor": null,
+          "value": "Field.Task.Description.begin"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Comments",
+          "validFor": null,
+          "value": "Field.Task.Description.end"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Company",
+          "validFor": null,
+          "value": "Field.Lead.Company"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Company",
+          "validFor": null,
+          "value": "Field.Lead.Company.begin"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Company",
+          "validFor": null,
+          "value": "Field.Lead.Company.end"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Contact",
+          "validFor": null,
+          "value": "Field.Registration_Form__c.Contact__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Contact Name",
+          "validFor": null,
+          "value": "Field.Case.ContactId"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Current Contact Tile for UG Record Action",
+          "validFor": null,
+          "value": "QuickAction.Contact.UserGem__CurrentContactTileForUGRecord"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Current Lead Tile for UG Record Action",
+          "validFor": null,
+          "value": "QuickAction.Lead.UserGem__CurrentLeadTileForUGRecord"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Description",
+          "validFor": null,
+          "value": "Field.Event.Description.cursor"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Description",
+          "validFor": null,
+          "value": "Field.CollaborationGroup.Description"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Description",
+          "validFor": null,
+          "value": "Field.Event.Description.begin"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Description",
+          "validFor": null,
+          "value": "Field.Case.Description.end"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Description",
+          "validFor": null,
+          "value": "Field.Event.Description.end"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Description",
+          "validFor": null,
+          "value": "Field.Case.Description.begin"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Description",
+          "validFor": null,
+          "value": "Field.CollaborationGroup.Description.begin"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Description",
+          "validFor": null,
+          "value": "Field.Case.Description.cursor"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Description",
+          "validFor": null,
+          "value": "Field.Case.Description"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Description",
+          "validFor": null,
+          "value": "Field.CollaborationGroup.Description.cursor"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Description",
+          "validFor": null,
+          "value": "Field.CollaborationGroup.Description.end"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Description",
+          "validFor": null,
+          "value": "Field.Event.Description"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Due Date",
+          "validFor": null,
+          "value": "Field.Task.ActivityDate"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Edit Comments Action",
+          "validFor": null,
+          "value": "QuickAction.Task.rcsfl__EditDescription"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Edit Comments Action",
+          "validFor": null,
+          "value": "QuickAction.Task.EditDescription"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Edit Comments Action",
+          "validFor": null,
+          "value": "QuickAction.Task.rcsfl__EditDescription_0"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Email",
+          "validFor": null,
+          "value": "Field.Lead.Email"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Email",
+          "validFor": null,
+          "value": "Field.Contact.Email"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Email Action",
+          "validFor": null,
+          "value": "QuickAction.SendEmail"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Email Send",
+          "validFor": null,
+          "value": "Field.et4ae5__SupportRequest__c.et4ae5__Send_Definition__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Email Template",
+          "validFor": null,
+          "value": "Field.OutgoingEmail.EmailTemplateId"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "End",
+          "validFor": null,
+          "value": "Field.Event.EndDateTime"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Event",
+          "validFor": null,
+          "value": "Field.Registration_Form__c.Event__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Event Registration",
+          "validFor": null,
+          "value": "Field.Survey_Reminder__c.Event_Registration__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Event Registration",
+          "validFor": null,
+          "value": "Field.Post_Event_Feedback__c.Event_Registration__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "First Name",
+          "validFor": null,
+          "value": "Field.Contact.FirstName.end"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "First Name",
+          "validFor": null,
+          "value": "Field.Contact.FirstName.begin"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "First Name",
+          "validFor": null,
+          "value": "Field.Lead.FirstName"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "First Name",
+          "validFor": null,
+          "value": "Field.Contact.FirstName"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "First Name",
+          "validFor": null,
+          "value": "Field.Lead.FirstName.begin"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "First Name",
+          "validFor": null,
+          "value": "Field.Lead.FirstName.end"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "From",
+          "validFor": null,
+          "value": "Field.OutgoingEmail.ValidatedFromAddress"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Group",
+          "validFor": null,
+          "value": "Field.CollaborationGroupRecord.CollaborationGroupId"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Group",
+          "validFor": null,
+          "value": "Field.CollaborationGroupMember.CollaborationGroupId"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Group Member Role",
+          "validFor": null,
+          "value": "Field.CollaborationGroupMember.CollaborationRole"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "HTML Body",
+          "validFor": null,
+          "value": "Field.OutgoingEmail.HtmlBody.begin"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "HTML Body",
+          "validFor": null,
+          "value": "Field.OutgoingEmail.HtmlBody.end"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "HTML Body",
+          "validFor": null,
+          "value": "Field.OutgoingEmail.HtmlBody"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "HTML Body",
+          "validFor": null,
+          "value": "Field.OutgoingEmail.HtmlBody.cursor"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Last Name",
+          "validFor": null,
+          "value": "Field.Contact.LastName.begin"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Last Name",
+          "validFor": null,
+          "value": "Field.Contact.LastName.end"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Last Name",
+          "validFor": null,
+          "value": "Field.Lead.LastName.end"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Last Name",
+          "validFor": null,
+          "value": "Field.Lead.LastName"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Last Name",
+          "validFor": null,
+          "value": "Field.Contact.LastName"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Last Name",
+          "validFor": null,
+          "value": "Field.Lead.LastName.begin"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Lead Status",
+          "validFor": null,
+          "value": "Field.Lead.Status"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Location",
+          "validFor": null,
+          "value": "Field.Event.Location"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Location",
+          "validFor": null,
+          "value": "Field.Event.Location.begin"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Location",
+          "validFor": null,
+          "value": "Field.Event.Location.end"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Log a Call Action",
+          "validFor": null,
+          "value": "QuickAction.Log_Call"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Log Activity Action",
+          "validFor": null,
+          "value": "QuickAction.Log_Activity"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Member",
+          "validFor": null,
+          "value": "Field.CollaborationGroupMember.MemberId"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Name",
+          "validFor": null,
+          "value": "Field.CollaborationGroup.Name.end"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Name",
+          "validFor": null,
+          "value": "Field.Task.WhoId"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Name",
+          "validFor": null,
+          "value": "Field.CollaborationGroup.Name.begin"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Name",
+          "validFor": null,
+          "value": "Field.Event.WhoId"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Name",
+          "validFor": null,
+          "value": "Field.CollaborationGroup.Name"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "New Case Action",
+          "validFor": null,
+          "value": "QuickAction.NewCase"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "New Event Action",
+          "validFor": null,
+          "value": "QuickAction.rcsfl__NewEvent"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "New Event Action",
+          "validFor": null,
+          "value": "QuickAction.NewEvent"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "New Group Action",
+          "validFor": null,
+          "value": "QuickAction.NewGroup"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "New Group Member Action",
+          "validFor": null,
+          "value": "QuickAction.CollaborationGroup.NewGroupMember"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "New Lead Action",
+          "validFor": null,
+          "value": "QuickAction.NewLead"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "New Lead Action",
+          "validFor": null,
+          "value": "QuickAction.UserGem__NewLead"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "New Lead Action",
+          "validFor": null,
+          "value": "QuickAction.New_Lead_Delegate_v_3"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "New Opportunity Action",
+          "validFor": null,
+          "value": "QuickAction.NewOpportunity"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Next Step",
+          "validFor": null,
+          "value": "Field.Opportunity.NextStep"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Next Step",
+          "validFor": null,
+          "value": "Field.Opportunity.NextStep.begin"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Next Step",
+          "validFor": null,
+          "value": "Field.Opportunity.NextStep.end"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "No Cancellation",
+          "validFor": null,
+          "value": "Field.Registration_Form__c.No_Cancellation__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Opportunity Name",
+          "validFor": null,
+          "value": "Field.Opportunity.Name.begin"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Opportunity Name",
+          "validFor": null,
+          "value": "Field.Opportunity.Name"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Opportunity Name",
+          "validFor": null,
+          "value": "Field.Opportunity.Name.end"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Opportunity Region",
+          "validFor": null,
+          "value": "Field.Opportunity.Opportunity_Region__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Past Contact Tile for UG Record Action",
+          "validFor": null,
+          "value": "QuickAction.Contact.UserGem__PastContactTileForUGRecord"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Phone",
+          "validFor": null,
+          "value": "Field.Contact.Phone"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Phone",
+          "validFor": null,
+          "value": "Field.Lead.Phone"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Priority",
+          "validFor": null,
+          "value": "Field.Task.Priority"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Priority",
+          "validFor": null,
+          "value": "Field.Case.Priority"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Record",
+          "validFor": null,
+          "value": "Field.CollaborationGroupRecord.RecordId"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Registration Type",
+          "validFor": null,
+          "value": "Field.Registration_Form__c.Registration_Type__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Related To",
+          "validFor": null,
+          "value": "Field.Event.WhatId"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Related To",
+          "validFor": null,
+          "value": "Field.OutgoingEmail.RelatedToId"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Relevant Assembly",
+          "validFor": null,
+          "value": "Field.Opportunity.Relevant_Assembly_mpl__c"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Request Feedback Action",
+          "validFor": null,
+          "value": "QuickAction.Event_Registration__c.Request_Feedback"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Salutation",
+          "validFor": null,
+          "value": "Field.Lead.Salutation"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Salutation",
+          "validFor": null,
+          "value": "Field.Contact.Salutation"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Send Form Action",
+          "validFor": null,
+          "value": "QuickAction.Send_Form"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Send Survey Action",
+          "validFor": null,
+          "value": "QuickAction.Event_Registration__c.Send_Survey"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Stage",
+          "validFor": null,
+          "value": "Field.Opportunity.StageName"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Start",
+          "validFor": null,
+          "value": "Field.Event.StartDateTime"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Status",
+          "validFor": null,
+          "value": "Field.Case.Status"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Status",
+          "validFor": null,
+          "value": "Field.Task.Status"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Subject",
+          "validFor": null,
+          "value": "Field.OutgoingEmail.Subject"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Subject",
+          "validFor": null,
+          "value": "Field.OutgoingEmail.Subject.begin"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Subject",
+          "validFor": null,
+          "value": "Field.Case.Subject"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Subject",
+          "validFor": null,
+          "value": "Field.Case.Subject.begin"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Subject",
+          "validFor": null,
+          "value": "Field.Event.Subject"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Subject",
+          "validFor": null,
+          "value": "Field.Case.Subject.end"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Subject",
+          "validFor": null,
+          "value": "Field.OutgoingEmail.Subject.end"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Subject",
+          "validFor": null,
+          "value": "Field.Task.Subject"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Support Request Action",
+          "validFor": null,
+          "value": "QuickAction.et4ae5__SendDefinition__c.et4ae5__Support_Request"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Title",
+          "validFor": null,
+          "value": "Field.Contact.Title.end"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Title",
+          "validFor": null,
+          "value": "Field.Lead.Title.begin"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Title",
+          "validFor": null,
+          "value": "Field.Contact.Title"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Title",
+          "validFor": null,
+          "value": "Field.Lead.Title.end"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Title",
+          "validFor": null,
+          "value": "Field.Lead.Title"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Title",
+          "validFor": null,
+          "value": "Field.Contact.Title.begin"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "To",
+          "validFor": null,
+          "value": "Field.OutgoingEmail.ToAddress.end"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "To",
+          "validFor": null,
+          "value": "Field.OutgoingEmail.ToAddress.begin"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "To",
+          "validFor": null,
+          "value": "Field.OutgoingEmail.ToAddress"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Type",
+          "validFor": null,
+          "value": "Field.Task.Type"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Update Case Action",
+          "validFor": null,
+          "value": "QuickAction.Case._LightningUpdateCase"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Update Contact Action",
+          "validFor": null,
+          "value": "QuickAction.Contact._LightningRelatedContact"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Update Event Action",
+          "validFor": null,
+          "value": "QuickAction.Event.Update"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "Update Voice Call Action",
+          "validFor": null,
+          "value": "QuickAction.VoiceCall._LightningCallNotes"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "UserGems Tile for New Contact Action",
+          "validFor": null,
+          "value": "QuickAction.UserGem__UserGems__c.UserGem__TileForNewContact"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "UserGems Tile for Past Contact Action",
+          "validFor": null,
+          "value": "QuickAction.UserGem__UserGems__c.UserGem__TileForPastContact"
+        },
+        {
+          "active": true,
+          "defaultValue": false,
+          "label": "View Activity Action",
+          "validFor": null,
+          "value": "QuickAction.View_Activity"
+        }
+      ],
+      "polymorphicForeignKey": false,
+      "precision": 0,
+      "queryByDistance": false,
+      "referenceTargetField": null,
+      "referenceTo": [],
+      "relationshipName": null,
+      "relationshipOrder": null,
+      "restrictedDelete": false,
+      "restrictedPicklist": true,
+      "scale": 0,
+      "searchPrefilterable": false,
+      "soapType": "xsd:string",
+      "sortable": true,
+      "type": "picklist",
+      "unique": false,
+      "updateable": true,
+      "writeRequiresMasterRead": false
+    },
+    {
+      "aggregatable": false,
+      "aiPredictionField": false,
+      "autoNumber": false,
+      "byteLength": 12000,
+      "calculated": false,
+      "calculatedFormula": null,
+      "cascadeDelete": false,
+      "caseSensitive": false,
+      "compoundFieldName": null,
+      "controllerName": null,
+      "createable": true,
+      "custom": false,
+      "defaultValue": null,
+      "defaultValueFormula": null,
+      "defaultedOnCreate": false,
+      "dependentPicklist": false,
+      "deprecatedAndHidden": false,
+      "digits": 0,
+      "displayLocationInDecimal": false,
+      "encrypted": false,
+      "externalId": false,
+      "extraTypeInfo": "plaintextarea",
+      "filterable": true,
+      "filteredLookupInfo": null,
+      "formulaTreatNullNumberAsZero": false,
+      "groupable": false,
+      "highScaleNumber": false,
+      "htmlFormatted": false,
+      "idLookup": false,
+      "inlineHelpText": null,
+      "label": "Value",
+      "length": 4000,
+      "mask": null,
+      "maskType": null,
+      "name": "Value",
+      "nameField": false,
+      "namePointing": false,
+      "nillable": true,
+      "permissionable": false,
+      "picklistValues": [],
+      "polymorphicForeignKey": false,
+      "precision": 0,
+      "queryByDistance": false,
+      "referenceTargetField": null,
+      "referenceTo": [],
+      "relationshipName": null,
+      "relationshipOrder": null,
+      "restrictedDelete": false,
+      "restrictedPicklist": false,
+      "scale": 0,
+      "searchPrefilterable": false,
+      "soapType": "xsd:string",
+      "sortable": true,
+      "type": "textarea",
+      "unique": false,
+      "updateable": true,
+      "writeRequiresMasterRead": false
+    },
+    {
+      "aggregatable": true,
+      "aiPredictionField": false,
+      "autoNumber": false,
+      "byteLength": 45,
+      "calculated": false,
+      "calculatedFormula": null,
+      "cascadeDelete": false,
+      "caseSensitive": false,
+      "compoundFieldName": null,
+      "controllerName": null,
+      "createable": true,
+      "custom": false,
+      "defaultValue": null,
+      "defaultValueFormula": null,
+      "defaultedOnCreate": false,
+      "dependentPicklist": false,
+      "deprecatedAndHidden": false,
+      "digits": 0,
+      "displayLocationInDecimal": false,
+      "encrypted": false,
+      "externalId": false,
+      "extraTypeInfo": null,
+      "filterable": true,
+      "filteredLookupInfo": null,
+      "formulaTreatNullNumberAsZero": false,
+      "groupable": true,
+      "highScaleNumber": false,
+      "htmlFormatted": false,
+      "idLookup": false,
+      "inlineHelpText": null,
+      "label": "Value Record ID",
+      "length": 15,
+      "mask": null,
+      "maskType": null,
+      "name": "ValueRecord",
+      "nameField": false,
+      "namePointing": false,
+      "nillable": true,
+      "permissionable": false,
+      "picklistValues": [],
+      "polymorphicForeignKey": false,
+      "precision": 0,
+      "queryByDistance": false,
+      "referenceTargetField": null,
+      "referenceTo": [],
+      "relationshipName": null,
+      "relationshipOrder": null,
+      "restrictedDelete": false,
+      "restrictedPicklist": false,
+      "scale": 0,
+      "searchPrefilterable": false,
+      "soapType": "xsd:string",
+      "sortable": true,
+      "type": "string",
+      "unique": false,
+      "updateable": true,
+      "writeRequiresMasterRead": false
+    },
+    {
+      "aggregatable": true,
+      "aiPredictionField": false,
+      "autoNumber": false,
+      "byteLength": 0,
+      "calculated": false,
+      "calculatedFormula": null,
+      "cascadeDelete": false,
+      "caseSensitive": false,
+      "compoundFieldName": null,
+      "controllerName": null,
+      "createable": true,
+      "custom": false,
+      "defaultValue": null,
+      "defaultValueFormula": null,
+      "defaultedOnCreate": false,
+      "dependentPicklist": false,
+      "deprecatedAndHidden": false,
+      "digits": 9,
+      "displayLocationInDecimal": false,
+      "encrypted": false,
+      "externalId": false,
+      "extraTypeInfo": null,
+      "filterable": true,
+      "filteredLookupInfo": null,
+      "formulaTreatNullNumberAsZero": false,
+      "groupable": true,
+      "highScaleNumber": false,
+      "htmlFormatted": false,
+      "idLookup": false,
+      "inlineHelpText": null,
+      "label": "Sort Order",
+      "length": 0,
+      "mask": null,
+      "maskType": null,
+      "name": "SortOrder",
+      "nameField": false,
+      "namePointing": false,
+      "nillable": false,
+      "permissionable": false,
+      "picklistValues": [],
+      "polymorphicForeignKey": false,
+      "precision": 0,
+      "queryByDistance": false,
+      "referenceTargetField": null,
+      "referenceTo": [],
+      "relationshipName": null,
+      "relationshipOrder": null,
+      "restrictedDelete": false,
+      "restrictedPicklist": false,
+      "scale": 0,
+      "searchPrefilterable": false,
+      "soapType": "xsd:int",
+      "sortable": true,
+      "type": "int",
+      "unique": false,
+      "updateable": true,
+      "writeRequiresMasterRead": false
+    }
+  ],
+  "hasSubtypes": false,
+  "implementedBy": null,
+  "implementsInterfaces": null,
+  "isInterface": false,
+  "isSubtype": false,
+  "keyPrefix": "0Ji",
+  "label": "Macro Instruction",
+  "labelPlural": "Macro Instructions",
+  "layoutable": false,
+  "listviewable": null,
+  "lookupLayoutable": null,
+  "mergeable": false,
+  "mruEnabled": false,
+  "name": "MacroInstruction",
+  "namedLayoutInfos": [],
+  "networkScopeFieldName": null,
+  "queryable": true,
+  "recordTypeInfos": [
+    {
+      "active": true,
+      "available": true,
+      "defaultRecordTypeMapping": true,
+      "developerName": "Master",
+      "master": true,
+      "name": "Master",
+      "recordTypeId": "012000000000000AAA",
+      "urls": {
+        "layout": "/services/data/v60.0/sobjects/MacroInstruction/describe/layouts/012000000000000AAA"
+      }
+    }
+  ],
+  "replicateable": true,
+  "retrieveable": true,
+  "searchLayoutable": false,
+  "searchable": false,
+  "sobjectDescribeOption": "FULL",
+  "supportedScopes": [
+    {
+      "label": "All macro instructions",
+      "name": "everything"
+    },
+    {
+      "label": "My macro instructions",
+      "name": "mine"
+    },
+    {
+      "label": "Queue owned macro instructions",
+      "name": "queue_owned"
+    },
+    {
+      "label": "My team's macro instructions",
+      "name": "team"
+    },
+    {
+      "label": "User owned macro instructions",
+      "name": "user_owned"
+    }
+  ],
+  "triggerable": false,
+  "undeletable": true,
+  "updateable": true,
+  "urls": {
+    "rowTemplate": "/services/data/v60.0/sobjects/MacroInstruction/{ID}",
+    "describe": "/services/data/v60.0/sobjects/MacroInstruction/describe",
+    "sobject": "/services/data/v60.0/sobjects/MacroInstruction"
+  }
+}

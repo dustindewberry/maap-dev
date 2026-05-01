@@ -1,0 +1,45 @@
+/* SearchInput Component Styles */
+
+.container {
+  width: 100%;
+}
+
+.inputWrapper {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border-radius: 4px;
+  border: 1px solid #D8DBDF;
+  padding: 12px 16px;
+  background: #fff;
+}
+
+.searchIcon {
+  flex-shrink: 0;
+  width: 16px;
+  height: 16px;
+  color: #5B616E;
+}
+
+.input {
+  width: 100%;
+  outline: none;
+  border: none;
+  background: transparent;
+  font-size: 14px;
+  font-family: inherit;
+  color: inherit;
+}
+
+.input::placeholder {
+  color: #4A4E5A;
+}
+
+.input:focus {
+  outline: none;
+}
+
+.inputWrapper:focus-within {
+  border-color: var(--color-primary, #0D5EBF);
+  box-shadow: 0 0 0 4px rgba(13, 94, 191, 0.1);
+}

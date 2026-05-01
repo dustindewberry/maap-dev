@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+pgdata/
+server.key
+server.crt
+/var/salesforce_schema/
+/salesforce_schema/

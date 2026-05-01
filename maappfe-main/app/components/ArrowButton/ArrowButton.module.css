@@ -1,0 +1,81 @@
+/* ArrowButton Component Styles */
+/* Reusable button with arrow icon */
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  border-radius: 100px;
+  padding: 12px 24px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  width: fit-content;
+  border: 1px solid;
+}
+
+.arrow {
+  flex-shrink: 0;
+  width: 18px;
+  height: 12px;
+}
+
+.arrowPath {
+  transition: fill 0.2s ease;
+}
+
+/* White variant: white bg, blue text/border/arrow */
+.white {
+  background-color: #fff;
+  color: #0D5EBF;
+  border-color: #0D5EBF;
+}
+
+.white .arrowPath {
+  fill: #0D5EBF;
+}
+
+.white:hover {
+  background-color: #f5f5f5;
+  transform: translateY(-1px);
+}
+
+.white:active {
+  transform: translateY(0);
+}
+
+/* Blue variant: blue bg, white text/border/arrow */
+.blue {
+  background-color: #0D5EBF;
+  color: #fff;
+  border-color: #fff;
+}
+
+.blue .arrowPath {
+  fill: #fff;
+}
+
+.blue:hover {
+  background-color: #0a4da3;
+  transform: translateY(-1px);
+}
+
+.blue:active {
+  transform: translateY(0);
+}
+
+/* Link styles - same as button */
+a.button {
+  text-decoration: none;
+}
+
+/* Disabled state */
+.button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.button:disabled:hover {
+  transform: none;
+}
